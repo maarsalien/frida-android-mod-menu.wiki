@@ -1,5 +1,3 @@
-# Frida Android Mod Menu
-
 ## What is this?
 
 This is a Java mod menu specially made for Frida. It is based on [Android-Mod-Menu](https://github.com/LGLTeam/Android-Mod-Menu) by [LGLTeam](https://github.com/LGLTeam).
